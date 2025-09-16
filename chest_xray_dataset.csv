@@ -1,0 +1,9 @@
+image,label
+train/NORMAL/img1.jpg,NORMAL
+train/NORMAL/img2.jpg,NORMAL
+train/PNEUMONIA/img3.jpg,PNEUMONIA
+train/PNEUMONIA/img4.jpg,PNEUMONIA
+train/COVID19/img5.jpg,COVID19
+test/NORMAL/img6.jpg,NORMAL
+test/PNEUMONIA/img7.jpg,PNEUMONIA
+test/COVID19/img8.jpg,COVID19
